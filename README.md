@@ -119,11 +119,11 @@ Return ONLY the JSON object. No explanation, no markdown, no extra text.
 ```
 
 ## Screenshots
-*(Add your screenshots here)*
+
 <img width="1613" height="621" alt="image" src="https://github.com/user-attachments/assets/8ea2ca70-97ac-48e4-87a2-c138ac878e02" />
 <img width="1849" height="743" alt="image" src="https://github.com/user-attachments/assets/1f8dcb0b-def4-4b7a-ba1f-4e212b56f604" />
 <img width="1872" height="748" alt="image" src="https://github.com/user-attachments/assets/16da57f6-2260-4a79-815c-51f29b401496" />
-<img width="1528" height="565" alt="image" src="https://github.com/user-attachments/assets/da2f90f6-e783-4a1c-a1e8-09d3f38b1f72" />
+<img width="1456" height="467" alt="image" src="https://github.com/user-attachments/assets/1721be99-d7c1-4cf3-83f0-64d067f64319" />
 <img width="728" height="187" alt="image" src="https://github.com/user-attachments/assets/e1aa9c0d-df98-4c26-b665-03e9a6293916" />
 <img width="717" height="316" alt="image" src="https://github.com/user-attachments/assets/0e2eb28d-07d7-4040-bc04-903a916c3e0f" />
 <img width="1154" height="473" alt="image" src="https://github.com/user-attachments/assets/ca2e885a-243b-4527-a12b-f0dfdb2d8ddb" />
